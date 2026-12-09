@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Warum bedrohte Tierarten und ihre Lebensräume Schutz brauchen. Entdecke Artenporträts, Naturschutzprojekte und konkrete Möglichkeiten zum Mitmachen.">
+  <title>Aussterbende Tierarten | Wildleben</title>
+  <link rel="stylesheet" href="assets/wildleben.css">
+  <script src="assets/wildleben.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header class="site-header wrap">
+    <a class="brand" href="./" aria-label="Wildleben – Startseite">wildleben<span aria-hidden="true"></span></a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#biodiversitaet">Biodiversität</a>
+      <a href="#tiere">Tierporträts</a>
+      <a href="#projekte">Schutzprojekte</a>
+      <a class="nav-action" href="#helfen">Mitmachen</a>
+    </nav>
+  </header>
+
+  <main id="inhalt" class="wrap">
+    <section class="hero" aria-labelledby="titel">
+      <div class="hero-copy">
+        <p class="eyebrow">Animals in Danger</p>
+        <h1 id="titel">Aussterbende <em>Tierarten</em></h1>
+        <p>Wir verändern Lebensräume schneller, als viele Arten sich anpassen können. Was geht verloren, wenn Arten verschwinden? Und wo können wir selbst etwas tun?</p>
+        <div class="actions">
+          <a class="btn" href="#tiere">Tierporträts entdecken</a>
+          <a class="btn outline" href="#helfen">Selbst aktiv werden</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/hero.webp" alt="Illustration eines Amurtigers im dichten grünen Wald" width="1260" height="840" fetchpriority="high">
+        <figcaption><a href="tiere/amurtiger.html">Amurtiger <span>Im Porträt</span></a></figcaption>
+      </figure>
+    </section>
+
+    <section id="biodiversitaet" class="section biodiversity" aria-labelledby="biodiversitaet-titel">
+      <div class="split">
+        <div>
+          <p class="eyebrow">Biodiversität</p>
+          <h2 id="biodiversitaet-titel">Was mit einer Art verloren geht</h2>
+          <p>Biodiversität umfasst die Vielfalt der Arten, die genetische Vielfalt innerhalb einer Art und die Vielfalt der Lebensräume. Alle drei bestimmen mit, wie gut sich Ökosysteme an Veränderungen anpassen können.</p>
+        </div>
+        <aside class="stat">
+          <strong>≈ 1 Million</strong>
+          <p>Tier- und Pflanzenarten sind laut der globalen IPBES-Bewertung von 2019 vom Aussterben bedroht.</p>
+          <a href="https://www.ipbes.net/global-assessment">Zur IPBES-Bewertung</a>
+        </aside>
+      </div>
+      <div class="three columns">
+        <div><h3>Bestäubung</h3><p>Wildbienen, Schwebfliegen und andere Insekten bestäuben Wild- und Nutzpflanzen. Fehlen sie, können sich manche Pflanzen schlechter vermehren und Erträge sinken.</p></div>
+        <div><h3>Nahrungsnetze</h3><p>Verschwindet eine Beuteart, verlieren ihre Fressfeinde eine Nahrungsquelle. Der Rückgang einer Art kann sich so auf viele andere auswirken.</p></div>
+        <div><h3>Widerstandsfähigkeit</h3><p>Unterschiedliche Arten und genetische Varianten reagieren verschieden auf Trockenheit, Hitze und Krankheiten. Geht diese Vielfalt zurück, können wichtige Funktionen leichter ausfallen.</p></div>
+      </div>
+      <div class="pressure">
+        <h3>Was das Artensterben antreibt</h3>
+        <p>Menschliche Eingriffe haben das Artensterben weltweit stark beschleunigt. Der Weltbiodiversitätsrat nennt fünf direkte Treiber:</p>
+        <ul class="drivers">
+          <li>Veränderte Land- und Meeresnutzung</li>
+          <li>Übernutzung durch Jagd, Fischerei und andere Entnahmen</li>
+          <li>Klimawandel</li>
+          <li>Verschmutzung</li>
+          <li>Invasive gebietsfremde Arten</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="tiere" class="section" aria-labelledby="tiere-titel">
+      <p class="eyebrow">Artenporträts</p>
+      <h2 id="tiere-titel">Bedrohte Tiere kennenlernen</h2>
+      <p class="lead">Entdecke ihre Lebensräume, was sie gefährdet und welche Schutzmaßnahmen helfen.</p>
+      <div class="filters" hidden>
+        <label for="artensuche">Porträts durchsuchen
+          <input id="artensuche" type="search" placeholder="Name, Gattung oder Lebensraum">
+        </label>
+        <label for="region">Region
+          <select id="region"><option value="">Alle Regionen</option><option>Afrika</option><option>Asien</option><option>Nordamerika</option><option>Ozeanien</option></select>
+        </label>
+        <label for="gattung">Gattung
+          <select id="gattung"><option value="">Alle Gattungen</option><option>Addax</option><option>Ailurus</option><option>Andrias</option><option>Eubalaena</option><option>Gavialis</option><option>Loxodonta</option><option>Pan</option><option>Panthera</option><option>Phocoena</option><option>Pongo</option><option>Strigops</option></select>
+        </label>
+        <button class="btn outline" id="reset" type="button">Filter zurücksetzen</button>
+        <p id="count" role="status"></p>
+      </div>
+      <div class="animal-grid">
+        <article class="animal" data-region="Asien" data-genus="Panthera">
+          <a class="poster-preview tiger-poster" href="tiere/amurtiger.html" tabindex="-1" aria-hidden="true"><img src="assets/tiger-poster.webp" alt="" width="640" height="960" loading="lazy"></a>
+          <div class="animal-copy">
+            <p class="eyebrow">Asien · Wald</p>
+            <h3>Amurtiger</h3>
+            <p class="scientific"><i>Panthera tigris</i> · Amur-Population</p>
+            <p>Entlang der russisch-chinesischen Grenze braucht diese Großkatze weitläufige, zusammenhängende Mischwälder.</p>
+            <a class="text-link" href="tiere/amurtiger.html">Zum Amurtiger-Porträt</a>
+          </div>
+        </article>
+        <article class="animal" data-region="Nordamerika" data-genus="Phocoena">
+          <a class="poster-preview vaquita-poster" href="tiere/vaquita.html" tabindex="-1" aria-hidden="true"><img src="assets/vaquita-poster.webp" alt="" width="679" height="960" loading="lazy"></a>
+          <div class="animal-copy">
+            <p class="eyebrow">Nordamerika · Meer</p>
+            <h3>Vaquita</h3>
+            <p class="scientific"><i>Phocoena sinus</i></p>
+            <p>Der kleine Schweinswal lebt ausschließlich im nördlichen Golf von Kalifornien. Stellnetze können für ihn tödlich sein.</p>
+            <a class="text-link" href="tiere/vaquita.html">Zum Vaquita-Porträt</a>
+          </div>
+        </article>
+        <article class="animal" data-region="Asien" data-genus="Pongo">
+          <a class="poster-preview" href="tiere/sumatra-orang-utan.html" tabindex="-1" aria-hidden="true"><img src="assets/sumatra-orang-utan-karte.webp" alt="" width="600" height="390" loading="lazy"></a>
+          <div class="animal-copy">
+            <p class="eyebrow">Asien · Tropischer Regenwald</p>
+            <h3>Sumatra-Orang-Utan</h3>
+            <p class="scientific"><i>Pongo abelii</i></p>
+            <p>Diese Menschenaffen leben im Norden Sumatras und verbringen einen großen Teil ihres Lebens in den Baumkronen.</p>
+            <a class="text-link" href="tiere/sumatra-orang-utan.html">Porträt lesen<span class="visually-hidden"> – Sumatra-Orang-Utan</span></a>
+          </div>
+        </article>
+        <article class="animal" data-region="Asien" data-genus="Panthera">
+          <a class="poster-preview" href="tiere/sumatra-tiger.html" tabindex="-1" aria-hidden="true"><img src="assets/sumatra-tiger-karte.webp" alt="" width="600" height="390" loading="lazy"></a>
+          <div class="animal-copy">
+            <p class="eyebrow">Asien · Tropischer Regenwald</p>
+            <h3>Sumatra-Tiger</h3>
+            <p class="scientific"><i>Panthera tigris</i> · Sumatra-Population</p>
+            <p>Sumatra ist die letzte Insel im Sunda-Raum mit einer wild lebenden Tigerpopulation. Die gestreifte Großkatze jagt meist allein.</p>
+            <a class="text-link" href="tiere/sumatra-tiger.html">Porträt lesen<span class="visually-hidden"> – Sumatra-Tiger</span></a>
+          </div>
+        </article>
+        <article class="animal" data-region="Afrika" data-genus="Loxodonta">
+          <a class="poster-preview" href="tiere/afrikanischer-waldelefant.html" tabindex="-1" aria-hidden="true"><img src="assets/afrikanischer-waldelefant-karte.webp" alt="" width="600" height="390" loading="lazy"></a>
+          <div class="animal-copy">
+            <p class="eyebrow">Afrika · Tropischer Regenwald</p>
+            <h3>Afrikanischer Waldelefant</h3>
+            <p class="scientific"><i>Loxodonta cyclotis</i></p>
+            <p>Der Waldelefant frisst Früchte und trägt ihre Samen durch die Regenwälder West- und Zentralafrikas.</p>
+            <a class="text-link" href="tiere/afrikanischer-waldelefant.html">Porträt lesen<span class="visually-hidden"> – Afrikanischer Waldelefant</span></a>
+          </div>
+        </article>
+        <article class="animal" data-region="Nordamerika" data-genus="Eubalaena">
+          <a class="poster-preview" href="tiere/nordatlantischer-glattwal.html" tabindex="-1" aria-hidden="true"><img src="assets/nordatlantischer-glattwal-karte.webp" alt="" width="600" height="390" loading="lazy"></a>
+          <div class="animal-copy">
+            <p class="eyebrow">Nordamerika · Nordatlantik</p>
+            <h3>Nordatlantischer Glattwal</h3>
+            <p class="scientific"><i>Eubalaena glacialis</i></p>
+            <p>Dieser Bartenwal zieht entlang der nordamerikanischen Atlantikküste zwischen seinen Nahrungs- und Fortpflanzungsgebieten.</p>
+            <a class="text-link" href="tiere/nordatlantischer-glattwal.html">Porträt lesen<span class="visually-hidden"> – Nordatlantischer Glattwal</span></a>
+          </div>
+        </article>
+        <article class="animal" data-region="Afrika" data-genus="Pan">
+          <a class="poster-preview" href="tiere/bonobo.html" tabindex="-1" aria-hidden="true"><img src="assets/bonobo-karte.webp" alt="" width="600" height="390" loading="lazy"></a>
+          <div class="animal-copy">
+            <p class="eyebrow">Afrika · Tropischer Regenwald</p>
+            <h3>Bonobo</h3>
+            <p class="scientific"><i>Pan paniscus</i></p>
+            <p>Bonobos leben in Gruppen in den Regenwäldern der Demokratischen Republik Kongo. Die Weibchen bilden enge soziale Bündnisse.</p>
+            <a class="text-link" href="tiere/bonobo.html">Porträt lesen<span class="visually-hidden"> – Bonobo</span></a>
+          </div>
+        </article>
+        <article class="animal" data-region="Asien" data-genus="Ailurus">
+          <a class="poster-preview" href="tiere/roter-panda.html" tabindex="-1" aria-hidden="true"><img src="assets/roter-panda-karte.webp" alt="" width="600" height="390" loading="lazy"></a>
+          <div class="animal-copy">
+            <p class="eyebrow">Asien · Bergwald</p>
+            <h3>Roter Panda</h3>
+            <p class="scientific"><i>Ailurus fulgens</i></p>
+            <p>Der Westliche Kleine Panda klettert geschickt und nutzt seinen langen Schwanz zum Balancieren. Bambus macht den größten Teil seiner Nahrung aus.</p>
+            <a class="text-link" href="tiere/roter-panda.html">Porträt lesen<span class="visually-hidden"> – Roter Panda</span></a>
+          </div>
+        </article>
+        <article class="animal" data-region="Ozeanien" data-genus="Strigops">
+          <a class="poster-preview" href="tiere/kakapo.html" tabindex="-1" aria-hidden="true"><img src="assets/kakapo-karte.webp" alt="" width="600" height="390" loading="lazy"></a>
+          <div class="animal-copy">
+            <p class="eyebrow">Ozeanien · Neuseeland</p>
+            <h3>Kākāpō</h3>
+            <p class="scientific"><i>Strigops habroptilus</i></p>
+            <p>Dieser nachtaktive Papagei kann nicht fliegen. Er bewegt sich zu Fuß und klettert auf Bäume, um Nahrung zu finden.</p>
+            <a class="text-link" href="tiere/kakapo.html">Porträt lesen<span class="visually-hidden"> – Kākāpō</span></a>
+          </div>
+        </article>
+        <article class="animal" data-region="Asien" data-genus="Gavialis">
+          <a class="poster-preview" href="tiere/ganges-gavial.html" tabindex="-1" aria-hidden="true"><img src="assets/ganges-gavial-karte.webp" alt="" width="600" height="390" loading="lazy"></a>
+          <div class="animal-copy">
+            <p class="eyebrow">Asien · Flüsse</p>
+            <h3>Ganges-Gavial</h3>
+            <p class="scientific"><i>Gavialis gangeticus</i></p>
+            <p>Die lange, schmale Schnauze des Gavials eignet sich zum Fischfang. Auf Sandbänken sonnen sich die Tiere und legen ihre Eier ab.</p>
+            <a class="text-link" href="tiere/ganges-gavial.html">Porträt lesen<span class="visually-hidden"> – Ganges-Gavial</span></a>
+          </div>
+        </article>
+        <article class="animal" data-region="Afrika" data-genus="Addax">
+          <a class="poster-preview" href="tiere/addax.html" tabindex="-1" aria-hidden="true"><img src="assets/addax-karte.webp" alt="" width="600" height="390" loading="lazy"></a>
+          <div class="animal-copy">
+            <p class="eyebrow">Afrika · Wüste</p>
+            <h3>Addax</h3>
+            <p class="scientific"><i>Addax nasomaculatus</i></p>
+            <p>Die Addax oder Mendesantilope ist an Trockenheit angepasst. Auf der Suche nach Nahrung kann sie weite Strecken durch die Wüste zurücklegen.</p>
+            <a class="text-link" href="tiere/addax.html">Porträt lesen<span class="visually-hidden"> – Addax</span></a>
+          </div>
+        </article>
+        <article class="animal" data-region="Asien" data-genus="Andrias">
+          <a class="poster-preview" href="tiere/chinesischer-riesensalamander.html" tabindex="-1" aria-hidden="true"><img src="assets/chinesischer-riesensalamander-karte.webp" alt="" width="600" height="390" loading="lazy"></a>
+          <div class="animal-copy">
+            <p class="eyebrow">Asien · Bergbäche</p>
+            <h3>Chinesischer Riesensalamander</h3>
+            <p class="scientific"><i>Andrias davidianus</i></p>
+            <p>Der Riesensalamander lebt im Wasser und nutzt Felsspalten als Verstecke. Forschende unterscheiden heute mehrere Arten chinesischer Riesensalamander.</p>
+            <a class="text-link" href="tiere/chinesischer-riesensalamander.html">Porträt lesen<span class="visually-hidden"> – Chinesischer Riesensalamander</span></a>
+          </div>
+        </article>
+        <article class="animal" data-region="Asien" data-genus="Pongo">
+          <a class="poster-preview" href="tiere/tapanuli-orang-utan.html" tabindex="-1" aria-hidden="true"><img src="assets/tapanuli-orang-utan-karte.webp" alt="" width="600" height="390" loading="lazy"></a>
+          <div class="animal-copy">
+            <p class="eyebrow">Asien · Tropischer Bergwald</p>
+            <h3>Tapanuli-Orang-Utan</h3>
+            <p class="scientific"><i>Pongo tapanuliensis</i></p>
+            <p>Der Tapanuli-Orang-Utan kommt nur im Waldgebiet Batang Toru auf Sumatra vor. Seine Verbreitung ist damit besonders klein.</p>
+            <a class="text-link" href="tiere/tapanuli-orang-utan.html">Porträt lesen<span class="visually-hidden"> – Tapanuli-Orang-Utan</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projekte" class="section" aria-labelledby="projekte-titel">
+      <p class="eyebrow">Schutzprojekte</p>
+      <h2 id="projekte-titel">Wie Naturschutz vor Ort wirkt</h2>
+      <div class="projects">
+        <article>
+          <p class="eyebrow">Deutschland · BUND</p>
+          <h3>Wildkatzenwälder von morgen</h3>
+          <p>Der BUND verbindet getrennte Waldgebiete mit begrünten Korridoren und verbessert die Lebensräume der Europäischen Wildkatze. Auch andere Waldtiere profitieren von der Vernetzung.</p>
+          <a class="text-link" href="https://www.bund.net/tiere-pflanzen/wildkatze/mitmach-angebote/">Aktionen vor Ort finden</a>
+        </article>
+        <article>
+          <p class="eyebrow">China · WWF</p>
+          <h3>Lebensraum in der Amur-Region</h3>
+          <p>Der WWF arbeitet in der Amur-Region am Schutz und an der Vernetzung von Lebensräumen für Amurtiger und Amur-Leoparden.</p>
+          <a class="text-link" href="https://www.wwf.de/themen-projekte/projektregionen/amur-region/lebensraum-und-zukunft-fuer-chinas-amur-tiger">Projekt in der Amur-Region</a>
+        </article>
+        <article>
+          <p class="eyebrow">Mexiko · NOAA Fisheries und Partner</p>
+          <h3>Vaquita-Schutz im Golf von Kalifornien</h3>
+          <p>Forschende erfassen die Tiere auch anhand ihrer Klicklaute. Der Verzicht auf Stellnetze im gesamten Lebensraum und Maßnahmen gegen illegale Fischerei sollen den tödlichen Beifang stoppen.</p>
+          <a class="text-link" href="https://www.fisheries.noaa.gov/species/vaquita/conservation-management">Schutzmaßnahmen für den Vaquita</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="helfen" class="section help" aria-labelledby="helfen-titel">
+      <div>
+        <p class="eyebrow">Mitmachen</p>
+        <h2 id="helfen-titel">Artenschutz fängt vor Ort an</h2>
+        <p>Ob auf dem Balkon, im Park oder mit einer Naturschutzgruppe: Hier kannst du konkret anfangen.</p>
+      </div>
+      <div class="help-list">
+        <article><h3>Lebensraum schaffen</h3><p>Pflanze heimische Wildstauden, die zu unterschiedlichen Zeiten blühen. Lass im Garten eine Ecke mit Laub oder Totholz stehen und verzichte auf Pestizide.</p><a href="https://www.nabu.de/aktiv-werden/naturnah-gaertnern">NABU-Tipps für Garten und Balkon</a></article>
+        <article><h3>Tiere beobachten und melden</h3><p>Zähle eine Stunde lang Vögel im Park, Garten oder vom Balkon aus. Melde deine Beobachtungen bei einer NABU-Zählaktion. Viele Meldungen zusammen helfen, Veränderungen zu erkennen.</p><a href="https://www.nabu.de/aktiv-werden/nabu-mitmachaktionen">NABU-Mitmachaktionen</a></article>
+        <article><h3>Zeit oder Geld geben</h3><p>Frag bei einer Naturschutzgruppe in deiner Nähe nach Pflegeeinsätzen und Pflanzaktionen. Wenn du spenden möchtest, prüfe beim Projektträger, wofür die Mittel verwendet werden. Spendenlinks findest du im Amurtiger- und im Vaquita-Porträt.</p><a href="#projekte">Schutzprojekte auswählen</a></article>
+      </div>
+    </section>
+
+    <section id="sammlung" class="section collection" aria-labelledby="sammlung-titel">
+      <div>
+        <p class="eyebrow">Quellen und Bildersammlung</p>
+        <h2 id="sammlung-titel">Nachlesen und mitnehmen</h2>
+        <p>Die Originalinfografiken findest du in den Tierporträts. Für Bestandsangaben und Gefährdungsstatus orientiere dich an den dort verlinkten Fachquellen. Das Titelbild ist eine KI-generierte Illustration.</p>
+        <ul class="sources">
+          <li><a href="https://www.ipbes.net/global-assessment">IPBES – Globale Bewertung der Biodiversität</a></li>
+          <li><a href="https://www.wwf.de/themen-projekte/artenlexikon/amur-tiger">WWF – Amurtiger im Artenlexikon</a></li>
+          <li><a href="https://www.fisheries.noaa.gov/species/vaquita">NOAA Fisheries – Vaquita</a></li>
+        </ul>
+      </div>
+      <div class="export-box" hidden>
+        <button class="btn outline" type="button" id="export">Website als HTML speichern</button>
+        <p>Enthält die Startseite, alle Tierporträts und ihre Originalgrafiken für die Offline-Nutzung.</p>
+        <p id="export-status" role="status"></p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer wrap"><span>Wildleben · Animals in Danger</span><span>Unabhängiges Informationsprojekt</span></footer>
+</body>
+</html>
