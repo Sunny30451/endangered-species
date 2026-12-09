@@ -69,8 +69,6 @@ async function createOfflinePage() {
     for (const element of article.querySelectorAll('[href], [src]')) baseUrls.set(element, url);
     return article;
   }));
-  main.append(...articles);
-
   const resources = new Map();
   function embed(url) {
     if (!resources.has(url)) {
@@ -79,7 +77,8 @@ async function createOfflinePage() {
     return resources.get(url);
   }
 
-  await Promise.all([...page.querySelectorAll('img[src], a[href]')].map(async element => {
+  const elements = [page, ...articles].flatMap(root => [...root.querySelectorAll('img[src], a[href]')]);
+  await Promise.all(elements.map(async element => {
     const attr = element.tagName === 'IMG' ? 'src' : 'href';
     const value = element.getAttribute(attr);
     if (value.startsWith('#')) return;
@@ -97,6 +96,7 @@ async function createOfflinePage() {
     }
   }));
 
+  main.append(...articles);
   return new Blob(['<!doctype html>\n', page.outerHTML], {type: 'text/html;charset=utf-8'});
 }
 
